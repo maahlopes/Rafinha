@@ -1,5 +1,3 @@
-# Rafinha
-
 // Define o endereço da minha API 
 const API_URL = '/api/produtos'
 
